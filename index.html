@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WeatherNow | Your Weather Dashboard</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="top-header">
+
+        <div class="logo">
+            <i class="fa-solid fa-cloud-sun"></i>
+            <h1>WeatherNow</h1>
+        </div>
+
+        <div class="header-message">
+            Your daily weather companion
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-container">
+
+        <!-- Welcome Section -->
+
+        <section class="welcome-section">
+
+            <div>
+                <h2>Weather Dashboard</h2>
+                <p>Check the weather and plan your day.</p>
+            </div>
+
+            <div class="current-date" id="currentDate">
+                <!-- JavaScript will insert the date here -->
+            </div>
+
+        </section>
+
+
+        <!-- ================= CITY SEARCH ================= -->
+
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search for a city..."
+                >
+
+                <button id="searchButton">
+                    Search
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CURRENT WEATHER ================= -->
+
+        <section class="current-weather-section" id="currentWeather">
+
+            <div class="weather-placeholder">
+
+                <i class="fa-solid fa-cloud-sun"></i>
+
+                <h3>Welcome to WeatherNow</h3>
+
+                <p>Search for a city to see its current weather.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WEATHER DETAILS ================= -->
+
+        <section class="weather-details-section" id="weatherDetails">
+
+            <!-- Weather details will be inserted using JavaScript -->
+
+        </section>
+
+
+        <!-- ================= 7 DAY FORECAST ================= -->
+
+        <section class="forecast-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>7-Day Forecast</h2>
+                    <p>Upcoming weather conditions</p>
+                </div>
+
+            </div>
+
+            <div class="forecast-container" id="forecastContainer">
+
+                <p class="forecast-placeholder">
+                    Your forecast will appear here.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
