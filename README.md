@@ -1,4 +1,5 @@
 # WeatherNow 🌤️
+![WeatherNow Dashboard Preview](screenshots/weathernow-preview.png)
 
 ### A Real-Time Weather Application
 
